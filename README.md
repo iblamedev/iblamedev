@@ -24,7 +24,6 @@
 [SESSION_INIT]
 > OPERATOR    : Dev Balaji A (iblamedev)
 > APPOINTMENT : Malware Research Intern @ K7 Computing
-> RECON_RANK  : Global Top 3 / 1,931 Teams (Pointer Overflow CTF 2026)
 > SPECIALTY   : Binary Reversing, DFIR, Threat Automation & LLM Red Teaming
 > ALGORITHMS  : 200/200 Days Completed (LeetCode DSA Streak)
 ```
