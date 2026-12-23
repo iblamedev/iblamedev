@@ -34,6 +34,8 @@
 
 | Repository | Domain | Stack & Badges | Core Capability |
 | :--- | :--- | :--- | :--- |
+| **[ZeroTouch v2 Studio](https://github.com/iblamedev/VIRTUAL-MOUSE-HAND-AND-EYE)** | Computer Vision & VFX | <img src="https://img.shields.io/badge/Python-OpenCV-0A0A0A?style=flat-square&logo=opencv" /> <img src="https://img.shields.io/badge/MediaPipe-Tasks-0A0A0A?style=flat-square&logo=google" /> | Real-time hand/face/silhouette studio: contactless mouse, HDR bloom, blink-triggered Thor/Odinforce & Bob/Sentry/Void VFX, Wanda, Doom & Strange modes. |
+| **[AegisOblivion](https://github.com/iblamedev/aegisoblivion)** | Security Engineering | <img src="https://img.shields.io/badge/Security-Platform-0A0A0A?style=flat-square&logo=gnubash" /> | Security engineering suite with full presentation, spec, and asset pipeline. |
 | **[ChronoTrace](https://github.com/iblamedev/chronotrace)** | SOC Telemetry | <img src="https://img.shields.io/badge/Python-3.14-0A0A0A?style=flat-square&logo=python" /> <img src="https://img.shields.io/badge/Qt-PySide6-0A0A0A?style=flat-square&logo=qt" /> <img src="https://img.shields.io/badge/DB-SQLite-0A0A0A?style=flat-square&logo=sqlite" /> | Parses 6 enterprise log streams; 23 detection rules & automated ReportLab PDF forensic generation. |
 | **[ctfbrain](https://github.com/iblamedev/ctfbrain)** | Threat Automation | <img src="https://img.shields.io/badge/Python-CLI-0A0A0A?style=flat-square&logo=python" /> <img src="https://img.shields.io/badge/Security-Harness-0A0A0A?style=flat-square&logo=gnubash" /> | Automated challenge taxonomy detection routing into 20+ specialized security scripts. |
 | **[POCTF 2026 Writeup](https://github.com/iblamedev/POCTF-2026-Writeup)** | Reverse Engineering | <img src="https://img.shields.io/badge/Arch-x86__64-0A0A0A?style=flat-square&logo=linux" /> <img src="https://img.shields.io/badge/Memory-Injection-0A0A0A?style=flat-square&logo=c" /> | Complete 69-challenge exploit writeups documenting memory manipulation, trust boundaries, & reversing. |
@@ -62,8 +64,20 @@
 [BINARY_REVERSING]   Ghidra · GDB · Volatility 3 · FTK Imager · x86_64 Assembly · PE Analysis
 [BLUE_TEAM_SIEM]     Splunk (Core Certified) · Syslog · Windows EVTX · Zeek · Anomaly Detection
 [AI_RED_TEAMING]     Prompt Injection · Context Leaks · SSRF · RAG Poisoning · CLLMSE Certified
+[COMPUTER_VISION]    OpenCV · MediaPipe Tasks · NumPy · Real-Time HDR Bloom & Silhouette Segmentation
 [SYSTEMS_COMPUTE]    Python · C · TypeScript · Bash · SQL · Assembly · Linux Internals
 ```
+
+---
+
+### :: OPEN-SOURCE CONTRIBUTIONS
+
+* **microsoft/autogen** — Anthropic tool contract & `tool_choice` schema preservation.
+* **microsoft/pyright** — Top-level `TypeVar` expansion before `with`-statement subtype checks.
+* **neovim/neovim** — `gx` opener lifecycle UI test coverage.
+* **jupyterlab/jupyterlab** — Galata `reload()` `waitUntil` documentation fix.
+* **openstreetmap/openstreetmap-website** — Missing-username handling in login authentication.
+* **cli / SecureFlow / constare** — Cross-owner web project validation, MCP intent guard contract, and workspace lock symlink hardening.
 
 ---
 
