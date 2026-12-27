@@ -1,12 +1,16 @@
-# Dev Balaji A
+<a href="https://devsky.space">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img src="./assets/header-light.svg" width="100%" alt="Dev Balaji — Cybersecurity Engineering, Systems Research, and Open Source. Building and studying secure, reliable software systems." />
+  </picture>
+</a>
 
-**Cybersecurity Engineering · Systems Research · Open Source**
-
-Building and studying secure, reliable software systems — from malware forensics and binary analysis to LLM security and upstream open-source tooling.
-
-[Portfolio](https://devsky.space) · [GitHub](https://github.com/iblamedev) · [LinkedIn](https://www.linkedin.com/in/dev-balaji/) · [devbalaji2006@gmail.com](mailto:devbalaji2006@gmail.com)
-
----
+<p align="center">
+  <a href="https://devsky.space"><img src="./assets/contact-portfolio.svg" width="220" alt="Portfolio: devsky.space" /></a>
+  <a href="https://www.linkedin.com/in/dev-balaji/"><img src="./assets/contact-linkedin.svg" width="220" alt="LinkedIn: in/dev-balaji" /></a>
+  <a href="mailto:devbalaji2006@gmail.com"><img src="./assets/contact-email.svg" width="220" alt="Email: devbalaji2006@gmail.com" /></a>
+</p>
 
 ## About
 
@@ -18,24 +22,55 @@ My work sits at the intersection of AI and LLM security, reverse engineering, SO
 
 ## Selected Work
 
-**[AegisOblivion](https://github.com/iblamedev/aegisoblivion)**<br />
-Security engineering suite with a structured presentation, specification, and asset pipeline.
+<a href="https://github.com/iblamedev/aegisoblivion">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-aegis-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-aegis-light.svg" />
+    <img src="./assets/project-aegis-light.svg" width="100%" alt="AegisOblivion — Security engineering suite with a structured presentation, specification, and asset pipeline." />
+  </picture>
+</a>
 
-**[ChronoTrace](https://github.com/iblamedev/chronotrace)**<br />
-SOC telemetry and forensics tool in Python 3.14, PySide6, and SQLite. Parses six enterprise log streams with 23 detection rules and automated ReportLab PDF reporting.
+<a href="https://github.com/iblamedev/chronotrace">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-chronotrace-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-chronotrace-light.svg" />
+    <img src="./assets/project-chronotrace-light.svg" width="49.5%" alt="ChronoTrace — SOC telemetry and forensics tool parsing 6 enterprise log streams with 23 rules and ReportLab PDF reports." />
+  </picture>
+</a>
+<a href="https://github.com/iblamedev/ctfbrain">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-ctfbrain-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-ctfbrain-light.svg" />
+    <img src="./assets/project-ctfbrain-light.svg" width="49.5%" alt="CTFBrain — Python CLI harness routing challenge taxonomy into 20+ specialized security scripts." />
+  </picture>
+</a>
 
-**[CTFBrain](https://github.com/iblamedev/ctfbrain)**<br />
-Python CLI security harness featuring automated challenge taxonomy detection that routes tasks into more than 20 specialized scripts.
-
-**[ZeroTouch](https://github.com/iblamedev/VIRTUAL-MOUSE-HAND-AND-EYE)**<br />
-Real-time hand, face, and silhouette computer-vision studio built with Python, OpenCV, and MediaPipe Tasks, combining contactless cursor control with visual effects.
-
-**[Cipher Requiem](https://github.com/iblamedev/cyber-defender)**<br />
-3D security awareness simulation built with Three.js and JavaScript around real-time incident scenarios.
+<a href="https://github.com/iblamedev/VIRTUAL-MOUSE-HAND-AND-EYE">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-zerotouch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-zerotouch-light.svg" />
+    <img src="./assets/project-zerotouch-light.svg" width="49.5%" alt="ZeroTouch — Real-time hand, face, and silhouette studio in Python, OpenCV, and MediaPipe Tasks." />
+  </picture>
+</a>
+<a href="https://github.com/iblamedev/cyber-defender">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-cipher-requiem-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-cipher-requiem-light.svg" />
+    <img src="./assets/project-cipher-requiem-light.svg" width="49.5%" alt="Cipher Requiem — 3D cyber-awareness RPG built with Three.js around real-time incidents." />
+  </picture>
+</a>
 
 ---
 
 ## Open-Source Contributions
+
+<a href="https://github.com/search?q=is%3Apr+author%3Aiblamedev+is%3Amerged&type=pullrequests">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/oss-light.svg" />
+    <img src="./assets/oss-light.svg" width="100%" alt="Open-Source Contributions: 06 merged, 06 open, 01 draft across OpenStreetMap, SecureFlow, LinkID, Constare, Pyright, JupyterLab, RepoHerd, TCalc, and Neovim." />
+  </picture>
+</a>
 
 ### Merged — 6
 
@@ -63,20 +98,11 @@ Real-time hand, face, and silhouette computer-vision studio built with Python, O
 
 ## Technical Focus
 
-**Application and Product Security**<br />
-Security engineering, trust-boundary analysis, input validation, TypeScript, Python.
-
-**Malware Research and Reverse Engineering**<br />
-Ghidra, GDB, Volatility 3, FTK Imager, x86_64 Assembly, PE analysis, Wireshark.
-
-**AI and LLM Security**<br />
-Prompt injection, context leaks, agent SSRF, RAG poisoning, MCP supply-chain risk.
-
-**SOC Engineering and Detection**<br />
-Splunk (Core Certified), Syslog, Windows EVTX, Zeek, anomaly detection, SQLite, PostgreSQL.
-
-**Systems and Software Reliability**<br />
-C, Python, TypeScript, Bash, SQL, Linux and Arch Linux internals.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img src="./assets/stack-light.svg" width="100%" alt="Technical Focus: Application and Product Security, Malware Research and Reverse Engineering, AI and LLM Security, SOC Engineering and Detection, Systems and Software Reliability." />
+</picture>
 
 ---
 

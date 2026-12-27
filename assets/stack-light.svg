@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" aria-label="Technical Focus: Application Security, Malware Research, AI and LLM Security, SOC Engineering, Systems Reliability">
+  <rect width="960" height="292" rx="18" fill="#f4f4ed" stroke="#d8c3b0" stroke-width="1"/>
+  <text x="48" y="42" fill="#73685f" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">TECHNICAL FOCUS</text>
+  <text x="48" y="76" fill="#9c683b" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">APPLICATION &amp; PRODUCT SECURITY</text>
+  <text x="346" y="76" fill="#1a120c" font-family="'Space Grotesk', 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Security engineering  ·  Trust-boundary analysis  ·  Input validation  ·  TypeScript  ·  Python</text>
+  <line x1="48" y1="94" x2="912" y2="94" stroke="#d8c3b0" stroke-width="0.8" opacity="0.55"/>
+  <text x="48" y="120" fill="#9c683b" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">MALWARE RESEARCH &amp; REVERSING</text>
+  <text x="346" y="120" fill="#1a120c" font-family="'Space Grotesk', 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Ghidra  ·  GDB  ·  Volatility 3  ·  FTK Imager  ·  x86_64 Assembly  ·  PE analysis  ·  Wireshark</text>
+  <line x1="48" y1="138" x2="912" y2="138" stroke="#d8c3b0" stroke-width="0.8" opacity="0.55"/>
+  <text x="48" y="164" fill="#9c683b" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">AI &amp; LLM SECURITY</text>
+  <text x="346" y="164" fill="#1a120c" font-family="'Space Grotesk', 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Prompt injection  ·  Context leaks  ·  Agent SSRF  ·  RAG poisoning  ·  MCP supply-chain risk</text>
+  <line x1="48" y1="182" x2="912" y2="182" stroke="#d8c3b0" stroke-width="0.8" opacity="0.55"/>
+  <text x="48" y="208" fill="#9c683b" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">SOC ENGINEERING &amp; DETECTION</text>
+  <text x="346" y="208" fill="#1a120c" font-family="'Space Grotesk', 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Splunk (Core Certified)  ·  Syslog  ·  Windows EVTX  ·  Zeek  ·  Anomaly detection  ·  SQLite  ·  PostgreSQL</text>
+  <line x1="48" y1="226" x2="912" y2="226" stroke="#d8c3b0" stroke-width="0.8" opacity="0.55"/>
+  <text x="48" y="252" fill="#9c683b" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">SYSTEMS &amp; SOFTWARE RELIABILITY</text>
+  <text x="346" y="252" fill="#1a120c" font-family="'Space Grotesk', 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">C  ·  Python  ·  TypeScript  ·  Bash  ·  SQL  ·  Linux  ·  Arch Linux internals</text>
+</svg>

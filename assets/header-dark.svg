@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-label="Dev Balaji — Cybersecurity Engineering and Systems Research">
+  <rect width="960" height="280" rx="20" fill="#020202" stroke="#3D2314" stroke-width="1"/>
+  <!-- Minimal architectural hairline composition -->
+  <line x1="760" y1="0" x2="760" y2="280" stroke="#3D2314" stroke-width="1" opacity="0.65"/>
+  <circle cx="860" cy="140" r="64" fill="none" stroke="#3D2314" stroke-width="1"/>
+  <circle cx="860" cy="140" r="36" fill="none" stroke="#C49B71" stroke-width="1.2" opacity="0.8"/>
+  <circle cx="860" cy="140" r="3.5" fill="#C49B71"/>
+  <line x1="796" y1="140" x2="924" y2="140" stroke="#3D2314" stroke-width="0.8" opacity="0.6"/>
+  <line x1="860" y1="76" x2="860" y2="204" stroke="#3D2314" stroke-width="0.8" opacity="0.6"/>
+  <!-- Top metadata -->
+  <text x="56" y="64" fill="#C49B71" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.2">IBLAMEDEV · ARCHIVE 2026</text>
+  <line x1="56" y1="80" x2="104" y2="80" stroke="#C49B71" stroke-width="1.5"/>
+  <!-- Hero typography -->
+  <text x="56" y="152" fill="#f4f4ed" font-family="'Space Grotesk', 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.6">DEV BALAJI</text>
+  <text x="56" y="188" fill="#C49B71" font-family="'Space Grotesk', 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0.3">Cybersecurity Engineering  ·  Systems Research  ·  Open Source</text>
+  <text x="56" y="226" fill="#8c8278" font-family="'Space Grotesk', 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Building and studying secure, reliable software systems — from malware forensics to upstream tooling.</text>
+</svg>

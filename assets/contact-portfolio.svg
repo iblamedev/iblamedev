@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60" viewBox="0 0 240 60" role="img" aria-label="Portfolio: devsky.space">
+  <rect width="240" height="60" rx="12" fill="#120e0b" stroke="#3D2314" stroke-width="1"/>
+  <g transform="translate(20, 20)" fill="none" stroke="#C49B71" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2a12 12 0 0 1 0 16M10 2a12 12 0 0 0 0 16"/>
+  </g>
+  <text x="52" y="27" fill="#f4f4ed" font-family="'Space Grotesk', 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.1">Portfolio</text>
+  <text x="52" y="44" fill="#8c8278" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">devsky.space</text>
+</svg>
