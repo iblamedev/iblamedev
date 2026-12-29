@@ -7,9 +7,27 @@
 </a>
 
 <p align="center">
-  <a href="https://devsky.space"><img src="./assets/contact-portfolio.svg" width="220" alt="Portfolio: devsky.space" /></a>
-  <a href="https://www.linkedin.com/in/dev-balaji/"><img src="./assets/contact-linkedin.svg" width="220" alt="LinkedIn: in/dev-balaji" /></a>
-  <a href="mailto:devbalaji2006@gmail.com"><img src="./assets/contact-email.svg" width="220" alt="Email: devbalaji2006@gmail.com" /></a>
+  <a href="https://devsky.space">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-portfolio.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-portfolio-light.svg" />
+      <img src="./assets/contact-portfolio-light.svg" width="256" alt="Portfolio: devsky.space" />
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/dev-balaji/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-linkedin.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-linkedin-light.svg" />
+      <img src="./assets/contact-linkedin-light.svg" width="256" alt="LinkedIn: in/dev-balaji" />
+    </picture>
+  </a>
+  <a href="mailto:devbalaji2006@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-email.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-email-light.svg" />
+      <img src="./assets/contact-email-light.svg" width="256" alt="Email: devbalaji2006@gmail.com" />
+    </picture>
+  </a>
 </p>
 
 ## About
@@ -68,27 +86,38 @@ My work sits at the intersection of AI and LLM security, reverse engineering, SO
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/oss-light.svg" />
-    <img src="./assets/oss-light.svg" width="100%" alt="Open-Source Contributions: 06 merged, 06 open, 01 draft across OpenStreetMap, SecureFlow, LinkID, Constare, Pyright, JupyterLab, RepoHerd, TCalc, and Neovim." />
+    <img src="./assets/oss-light.svg" width="560" alt="Open-Source Contributions: 11 merged, 10 open, 01 draft." />
   </picture>
 </a>
 
-### Merged — 6
+OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · Flatpak · CreatorOs · Pyright · JupyterLab · RepoHerd · Aequalyn · Neovim
+
+### Merged — 11
 
 - **[OpenStreetMap #7720](https://github.com/openstreetmap/openstreetmap-website/pull/7720)** — Fix login handling for empty passwords.
 - **[SecureFlow #3105](https://github.com/GauravKarakoti/SecureFlow/pull/3105)** — Clarify MCP intent guard contract.
+- **[SecureFlow #3317](https://github.com/GauravKarakoti/SecureFlow/pull/3317)** — Handle CRLF, mixed, and CR line endings in `extractFunctionDefinitions`.
+- **[SecureFlow #3318](https://github.com/GauravKarakoti/SecureFlow/pull/3318)** — Preserve plain reason text alongside `expires=` in ignore comments.
 - **[LinkID #979](https://github.com/vishnukothakapu/linkid/pull/979)** — Environment variables reference for local development.
+- **[LinkID #1030](https://github.com/vishnukothakapu/linkid/pull/1030)** — Avoid double `?` and duplicate `v=` in YouTube deep links.
 - **[Constare #28](https://github.com/ramnnn2006/constare/pull/28)** — Harden workspace run-lock lifecycle.
 - **[Constare #29](https://github.com/ramnnn2006/constare/pull/29)** — Reject blank replay modes.
 - **[Constare #30](https://github.com/ramnnn2006/constare/pull/30)** — Restore canonical JSON schema paths.
+- **[TCalc #272](https://github.com/Sandesh13fr/TCalc/pull/272)** — Expand secret filename patterns for `.env` variants and credential files. `OSCI`
+- **[Whynot #127](https://github.com/thecodeworm/whynot/pull/127)** — Disable color and progress escapes when `TERM=dumb`.
 
-### Open — 6
+### Open — 10
 
+- **[Flatpak #7063](https://github.com/flatpak/flatpak/pull/7063)** — Fall back to bounded-FD directory removal on `EMFILE`.
 - **[Pyright #12189](https://github.com/microsoft/pyright/pull/12189)** — Expand top-level `TypeVar`s before `with`-statement subtype checks.
 - **[JupyterLab #20902](https://github.com/jupyterlab/jupyterlab/pull/20902)** — Fix `reload()` `waitUntil` default in JSDoc.
 - **[RepoHerd #71](https://github.com/Viranshul-P/repoherd/pull/71)** — CLI help and version options. `SWoC27`
 - **[RepoHerd #72](https://github.com/Viranshul-P/repoherd/pull/72)** — Target-branch pull request check. `SWoC27`
 - **[RepoHerd #73](https://github.com/Viranshul-P/repoherd/pull/73)** — Maximum changed-lines check. `SWoC27`
-- **[TCalc #272](https://github.com/Sandesh13fr/TCalc/pull/272)** — Secret filename detection patterns. `OSCI`
+- **[LinkID #1031](https://github.com/vishnukothakapu/linkid/pull/1031)** — Merge overflow counts into existing `Other` bucket. `OSCI`
+- **[CreatorOs #1636](https://github.com/aashutoshkumarbhardwaj/CreatorOs/pull/1636)** — Reject inherited prototype keys in quote option validation. `OSCI`
+- **[Aequalyn #1](https://github.com/Aequalyn/aequalyn/pull/1)** — Prevent sibling-prefix symlink bypass in `no_escapes()`.
+- **[Aequalyn Market #26](https://github.com/Aequalyn/aequalyn-market/pull/26)** — Anchor `field()` headings and normalize non-GitHub hosts.
 
 ### Draft — 1
 
@@ -98,11 +127,20 @@ My work sits at the intersection of AI and LLM security, reverse engineering, SO
 
 ## Technical Focus
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img src="./assets/stack-light.svg" width="100%" alt="Technical Focus: Application and Product Security, Malware Research and Reverse Engineering, AI and LLM Security, SOC Engineering and Detection, Systems and Software Reliability." />
-</picture>
+**Application & Product Security**
+Security engineering · Trust-boundary analysis · Input validation · TypeScript · Python
+
+**Malware Research & Reversing**
+Ghidra · GDB · Volatility 3 · FTK Imager · x86_64 Assembly · PE analysis · Wireshark
+
+**AI & LLM Security**
+Prompt injection · Context leaks · Agent SSRF · RAG poisoning · MCP supply-chain risk
+
+**SOC Engineering & Detection**
+Splunk (Core Certified) · Syslog · Windows EVTX · Zeek · Anomaly detection · SQLite · PostgreSQL
+
+**Systems & Software Reliability**
+C · Python · TypeScript · Bash · SQL · Linux · Arch Linux internals
 
 ---
 
