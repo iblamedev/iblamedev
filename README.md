@@ -86,13 +86,13 @@ My work sits at the intersection of AI and LLM security, reverse engineering, SO
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/oss-light.svg" />
-    <img src="./assets/oss-light.svg" width="560" alt="Open-Source Contributions: 15 merged, 07 open, 01 draft." />
+    <img src="./assets/oss-light.svg" width="560" alt="Open-Source Contributions: 16 merged, 13 open, 01 draft." />
   </picture>
 </a>
 
-OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · ReRu · Flatpak · CreatorOs · Pyright · JupyterLab · RepoHerd · Aequalyn · Neovim
+OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · RepoHerd · CrushML · ReRu · Flatpak · Pyright · JupyterLab · CreatorOs · Aequalyn · No Thanks AI · Trajectory-IR · Gopher · Blink · SELLABLE · Quoppa Escape · Neovim
 
-### Merged — 15
+### Merged — 16
 
 - **[OpenStreetMap #7720](https://github.com/openstreetmap/openstreetmap-website/pull/7720)** — Fix login handling for empty passwords.
 - **[SecureFlow #3105](https://github.com/GauravKarakoti/SecureFlow/pull/3105)** — Clarify MCP intent guard contract.
@@ -109,10 +109,17 @@ OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · ReRu · 
 - **[RepoHerd #71](https://github.com/Viranshul-P/repoherd/pull/71)** — CLI help and version options. `SWoC27`
 - **[RepoHerd #72](https://github.com/Viranshul-P/repoherd/pull/72)** — Target-branch pull request check. `SWoC27`
 - **[RepoHerd #73](https://github.com/Viranshul-P/repoherd/pull/73)** — Maximum changed-lines check. `SWoC27`
+- **[CrushML #61](https://github.com/yashmehla/crushml-rs/pull/61)** — Normalize `results.json` paths and report headless browser-open failures. `SWoC27`
 
-### Open — 7
+### Open — 13
 
+- **[Quoppa Escape #41](https://github.com/quoppagames/escape.quoppa.xyz/pull/41)** — *The Salt-Glass Conservatory*, an Intermediate room playable with sound off. `SWoC27`
 - **[ReRu #293](https://github.com/mansiverma897993/ReRu/pull/293)** — Report execution time for blocking commands in `INFO commandstats`. `SWoC27`
+- **[Blink #42](https://github.com/francescaClementine/Blink/pull/42)** — Opt-in async Linux break automation hooks (`on_break_start` / `on_break_end`). `SWoC27`
+- **[Trajectory-IR #754](https://github.com/Coder-s-OG-s/Trajectory-IR/pull/754)** — Pass build version to MCP server and list all install hosts in help. `SWoC27`
+- **[Gopher #52](https://github.com/pyarchana/gopher/pull/52)** — Center value-only search previews around the first match. `SWoC27`
+- **[SELLABLE #617](https://github.com/HarshDubey23/SELLABLE/pull/617)** — Use a unique temp file during the `doctor` write check. `SWoC27`
+- **[No Thanks AI #32](https://github.com/Viranshul-P/no-thanks-ai/pull/32)** — Add JetBrains IDEs guide. `SWoC27`
 - **[Flatpak #7063](https://github.com/flatpak/flatpak/pull/7063)** — Fall back to bounded-FD directory removal on `EMFILE`.
 - **[Pyright #12189](https://github.com/microsoft/pyright/pull/12189)** — Expand top-level `TypeVar`s before `with`-statement subtype checks.
 - **[JupyterLab #20902](https://github.com/jupyterlab/jupyterlab/pull/20902)** — Fix `reload()` `waitUntil` default in JSDoc.
