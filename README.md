@@ -86,13 +86,13 @@ My work sits at the intersection of AI and LLM security, reverse engineering, SO
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/oss-light.svg" />
-    <img src="./assets/oss-light.svg" width="560" alt="Open-Source Contributions: 17 merged, 20 open, 01 draft." />
+    <img src="./assets/oss-light.svg" width="560" alt="Open-Source Contributions: 18 merged, 19 open, 01 draft." />
   </picture>
 </a>
 
 OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · RepoHerd · CrushML · ZenV · Quoppa Escape · ReRu · Blink · Trajectory-IR · Gopher · SELLABLE · No Thanks AI · GolangForAll · ONUS · ReconGrid-AI · Wirecheck · Miscount · Sagad · Folio · Flatpak · Pyright · JupyterLab · CreatorOs · Aequalyn · Neovim
 
-### Merged — 17
+### Merged — 18
 
 - **[OpenStreetMap #7720](https://github.com/openstreetmap/openstreetmap-website/pull/7720)** — Fix login handling for empty passwords.
 - **[SecureFlow #3105](https://github.com/GauravKarakoti/SecureFlow/pull/3105)** — Clarify MCP intent guard contract.
@@ -111,8 +111,9 @@ OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · RepoHerd
 - **[RepoHerd #73](https://github.com/Viranshul-P/repoherd/pull/73)** — Maximum changed-lines check. `SWoC27`
 - **[CrushML #61](https://github.com/yashmehla/crushml-rs/pull/61)** — Normalize `results.json` paths and report headless browser-open failures. `SWoC27`
 - **[ZenV #82](https://github.com/ashroxy/zenv/pull/82)** — Add AI agent SSH lease quickstart for `agentd`. `SWoC27`
+- **[GolangForAll #63](https://github.com/dhawalshankar/golang4all/pull/63)** — Improve Windows setup instructions in `CONTRIBUTING.md`. `SWoC27`
 
-### Open — 20
+### Open — 19
 
 - **[Quoppa Escape #41](https://github.com/quoppagames/escape.quoppa.xyz/pull/41)** — *The Salt-Glass Conservatory*, an Intermediate room playable with sound off. `SWoC27`
 - **[ReRu #293](https://github.com/mansiverma897993/ReRu/pull/293)** — Report execution time for blocking commands in `INFO commandstats`. `SWoC27`
@@ -121,7 +122,6 @@ OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · RepoHerd
 - **[Gopher #52](https://github.com/pyarchana/gopher/pull/52)** — Center value-only search previews around the first match. `SWoC27`
 - **[SELLABLE #617](https://github.com/HarshDubey23/SELLABLE/pull/617)** — Use a unique temp file during the `doctor` write check. `SWoC27`
 - **[No Thanks AI #32](https://github.com/Viranshul-P/no-thanks-ai/pull/32)** — Add JetBrains IDEs guide. `SWoC27`
-- **[GolangForAll #63](https://github.com/dhawalshankar/golang4all/pull/63)** — Improve Windows setup instructions in `CONTRIBUTING.md`. `SWoC27`
 - **[ONUS #59](https://github.com/maverickaayush/ONUS/pull/59)** — Review and fix native development instructions. `SWoC27`
 - **[ReconGrid-AI #219](https://github.com/AkshayHaldar/ReconGrid-AI/pull/219)** — Cap webhook body size, add replay window, and prevent pulse spoofing. `SWoC27`
 - **[Wirecheck #754](https://github.com/NAMAN-VERMA-02/wirecheck/pull/754)** — Reject missing or outside paths in `map --focus`. `SWoC27`
@@ -164,6 +164,7 @@ C · Python · TypeScript · Bash · SQL · Linux · Arch Linux internals
 
 - **Malware Research Intern, K7 Computing** *(Completed, November 2026)* — Memory forensics with FTK Imager and Volatility 3 following the AVAR Asia Cyber Catalyst Workshop / K7 Academy, awarded a Rs.5,000 voucher.
 - **Pointer Overflow CTF 2026 (UWSP, United States)** — Ranked 3rd of 1,931 teams; 55 of 69 individual solves across game hacking, binary exploitation, and reverse engineering. Writeups: [POCTF 2026 Writeup](https://github.com/iblamedev/POCTF-2026-Writeup).
+- **Hack The Box Write-ups** — 30 completed labs across Starting Point Tier 0 (4), Reversing/Web/Satellite Challenges (6), and DFIR/CTI Sherlocks (20). Writeups: [HTB-Writeups](https://github.com/iblamedev/HTB-Writeups).
 - **Coimbatore Innovation Hackathon (CIH 2026)** — Winner (1st of 600+ teams) with FinNova, an AI-powered financial fraud detection platform.
 - **OWASP ByteMe CTF 2026** — Ranked 40th of 300+ teams (solo division); 31 challenges solved (6,500 pts).
 - **Certified LLM Security Expert (CLLMSE), Red Team Leaders** — Practical work covering prompt injection, RAG poisoning, agent SSRF, and MCP supply-chain risk.
