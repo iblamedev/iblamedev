@@ -1,4 +1,4 @@
-<a href="https://devsky.space">
+<a href="https://devbalaji.online">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
@@ -7,11 +7,11 @@
 </a>
 
 <p align="center">
-  <a href="https://devsky.space">
+  <a href="https://devbalaji.online">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-portfolio.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/contact-portfolio-light.svg" />
-      <img src="./assets/contact-portfolio-light.svg" width="256" alt="Portfolio: devsky.space" />
+      <img src="./assets/contact-portfolio-light.svg" width="256" alt="Portfolio: devbalaji.online" />
     </picture>
   </a>
   <a href="https://www.linkedin.com/in/dev-balaji/">
@@ -86,13 +86,13 @@ My work sits at the intersection of AI and LLM security, reverse engineering, SO
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/oss-light.svg" />
-    <img src="./assets/oss-light.svg" width="560" alt="Open-Source Contributions: 18 merged, 19 open, 01 draft." />
+    <img src="./assets/oss-light.svg" width="560" alt="Open-Source Contributions: 19 merged, 19 open, 01 draft." />
   </picture>
 </a>
 
 OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · RepoHerd · CrushML · ZenV · Quoppa Escape · ReRu · Blink · Trajectory-IR · Gopher · SELLABLE · No Thanks AI · GolangForAll · ONUS · ReconGrid-AI · Wirecheck · Miscount · Sagad · Folio · Flatpak · Pyright · JupyterLab · CreatorOs · Aequalyn · Neovim
 
-### Merged — 18
+### Merged — 19
 
 - **[OpenStreetMap #7720](https://github.com/openstreetmap/openstreetmap-website/pull/7720)** — Fix login handling for empty passwords.
 - **[SecureFlow #3105](https://github.com/GauravKarakoti/SecureFlow/pull/3105)** — Clarify MCP intent guard contract.
@@ -174,4 +174,4 @@ C · Python · TypeScript · Bash · SQL · Linux · Arch Linux internals
 
 *The quieter you become, the more you are able to hear.*
 
-[devsky.space](https://devsky.space)
+[devbalaji.online](https://devbalaji.online)
