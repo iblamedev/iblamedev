@@ -86,13 +86,13 @@ My work sits at the intersection of AI and LLM security, reverse engineering, SO
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/oss-light.svg" />
-    <img src="./assets/oss-light.svg" width="560" alt="Open-Source Contributions: 12 merged, 10 open, 01 draft." />
+    <img src="./assets/oss-light.svg" width="560" alt="Open-Source Contributions: 15 merged, 07 open, 01 draft." />
   </picture>
 </a>
 
 OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · ReRu · Flatpak · CreatorOs · Pyright · JupyterLab · RepoHerd · Aequalyn · Neovim
 
-### Merged — 12
+### Merged — 15
 
 - **[OpenStreetMap #7720](https://github.com/openstreetmap/openstreetmap-website/pull/7720)** — Fix login handling for empty passwords.
 - **[SecureFlow #3105](https://github.com/GauravKarakoti/SecureFlow/pull/3105)** — Clarify MCP intent guard contract.
@@ -106,16 +106,16 @@ OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · ReRu · 
 - **[Constare #30](https://github.com/ramnnn2006/constare/pull/30)** — Restore canonical JSON schema paths.
 - **[TCalc #272](https://github.com/Sandesh13fr/TCalc/pull/272)** — Expand secret filename patterns for `.env` variants and credential files. `OSCI`
 - **[Whynot #127](https://github.com/thecodeworm/whynot/pull/127)** — Disable color and progress escapes when `TERM=dumb`.
+- **[RepoHerd #71](https://github.com/Viranshul-P/repoherd/pull/71)** — CLI help and version options. `SWoC27`
+- **[RepoHerd #72](https://github.com/Viranshul-P/repoherd/pull/72)** — Target-branch pull request check. `SWoC27`
+- **[RepoHerd #73](https://github.com/Viranshul-P/repoherd/pull/73)** — Maximum changed-lines check. `SWoC27`
 
-### Open — 10
+### Open — 7
 
 - **[ReRu #293](https://github.com/mansiverma897993/ReRu/pull/293)** — Report execution time for blocking commands in `INFO commandstats`. `SWoC27`
 - **[Flatpak #7063](https://github.com/flatpak/flatpak/pull/7063)** — Fall back to bounded-FD directory removal on `EMFILE`.
 - **[Pyright #12189](https://github.com/microsoft/pyright/pull/12189)** — Expand top-level `TypeVar`s before `with`-statement subtype checks.
 - **[JupyterLab #20902](https://github.com/jupyterlab/jupyterlab/pull/20902)** — Fix `reload()` `waitUntil` default in JSDoc.
-- **[RepoHerd #71](https://github.com/Viranshul-P/repoherd/pull/71)** — CLI help and version options. `SWoC27`
-- **[RepoHerd #72](https://github.com/Viranshul-P/repoherd/pull/72)** — Target-branch pull request check. `SWoC27`
-- **[RepoHerd #73](https://github.com/Viranshul-P/repoherd/pull/73)** — Maximum changed-lines check. `SWoC27`
 - **[CreatorOs #1636](https://github.com/aashutoshkumarbhardwaj/CreatorOs/pull/1636)** — Reject inherited prototype keys in quote option validation. `OSCI`
 - **[Aequalyn #1](https://github.com/Aequalyn/aequalyn/pull/1)** — Prevent sibling-prefix symlink bypass in `no_escapes()`.
 - **[Aequalyn Market #26](https://github.com/Aequalyn/aequalyn-market/pull/26)** — Anchor `field()` headings and normalize non-GitHub hosts.
