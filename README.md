@@ -86,13 +86,13 @@ My work sits at the intersection of AI and LLM security, reverse engineering, SO
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/oss-light.svg" />
-    <img src="./assets/oss-light.svg" width="560" alt="Open-Source Contributions: 16 merged, 13 open, 01 draft." />
+    <img src="./assets/oss-light.svg" width="560" alt="Open-Source Contributions: 17 merged, 20 open, 01 draft." />
   </picture>
 </a>
 
-OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · RepoHerd · CrushML · ReRu · Flatpak · Pyright · JupyterLab · CreatorOs · Aequalyn · No Thanks AI · Trajectory-IR · Gopher · Blink · SELLABLE · Quoppa Escape · Neovim
+OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · RepoHerd · CrushML · ZenV · Quoppa Escape · ReRu · Blink · Trajectory-IR · Gopher · SELLABLE · No Thanks AI · GolangForAll · ONUS · ReconGrid-AI · Wirecheck · Miscount · Sagad · Folio · Flatpak · Pyright · JupyterLab · CreatorOs · Aequalyn · Neovim
 
-### Merged — 16
+### Merged — 17
 
 - **[OpenStreetMap #7720](https://github.com/openstreetmap/openstreetmap-website/pull/7720)** — Fix login handling for empty passwords.
 - **[SecureFlow #3105](https://github.com/GauravKarakoti/SecureFlow/pull/3105)** — Clarify MCP intent guard contract.
@@ -110,8 +110,9 @@ OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · RepoHerd
 - **[RepoHerd #72](https://github.com/Viranshul-P/repoherd/pull/72)** — Target-branch pull request check. `SWoC27`
 - **[RepoHerd #73](https://github.com/Viranshul-P/repoherd/pull/73)** — Maximum changed-lines check. `SWoC27`
 - **[CrushML #61](https://github.com/yashmehla/crushml-rs/pull/61)** — Normalize `results.json` paths and report headless browser-open failures. `SWoC27`
+- **[ZenV #82](https://github.com/ashroxy/zenv/pull/82)** — Add AI agent SSH lease quickstart for `agentd`. `SWoC27`
 
-### Open — 13
+### Open — 20
 
 - **[Quoppa Escape #41](https://github.com/quoppagames/escape.quoppa.xyz/pull/41)** — *The Salt-Glass Conservatory*, an Intermediate room playable with sound off. `SWoC27`
 - **[ReRu #293](https://github.com/mansiverma897993/ReRu/pull/293)** — Report execution time for blocking commands in `INFO commandstats`. `SWoC27`
@@ -120,6 +121,13 @@ OpenStreetMap · SecureFlow · LinkID · Constare · TCalc · Whynot · RepoHerd
 - **[Gopher #52](https://github.com/pyarchana/gopher/pull/52)** — Center value-only search previews around the first match. `SWoC27`
 - **[SELLABLE #617](https://github.com/HarshDubey23/SELLABLE/pull/617)** — Use a unique temp file during the `doctor` write check. `SWoC27`
 - **[No Thanks AI #32](https://github.com/Viranshul-P/no-thanks-ai/pull/32)** — Add JetBrains IDEs guide. `SWoC27`
+- **[GolangForAll #63](https://github.com/dhawalshankar/golang4all/pull/63)** — Improve Windows setup instructions in `CONTRIBUTING.md`. `SWoC27`
+- **[ONUS #59](https://github.com/maverickaayush/ONUS/pull/59)** — Review and fix native development instructions. `SWoC27`
+- **[ReconGrid-AI #219](https://github.com/AkshayHaldar/ReconGrid-AI/pull/219)** — Cap webhook body size, add replay window, and prevent pulse spoofing. `SWoC27`
+- **[Wirecheck #754](https://github.com/NAMAN-VERMA-02/wirecheck/pull/754)** — Reject missing or outside paths in `map --focus`. `SWoC27`
+- **[Miscount #18](https://github.com/Brendan-Lim/miscount/pull/18)** — Support `.csv.gz` and `.tsv.gz` compressed files. `SWoC27`
+- **[Sagad #111](https://github.com/ArulSrivastva/Sagad/pull/111)** — Document native pytest plugin in `sdks/python/README.md`. `SWoC27`
+- **[Folio #25](https://github.com/amiitt001/folio/pull/25)** — Add offline retrieval tests for `engine.chunks` and `engine.retrieve`. `SWoC27`
 - **[Flatpak #7063](https://github.com/flatpak/flatpak/pull/7063)** — Fall back to bounded-FD directory removal on `EMFILE`.
 - **[Pyright #12189](https://github.com/microsoft/pyright/pull/12189)** — Expand top-level `TypeVar`s before `with`-statement subtype checks.
 - **[JupyterLab #20902](https://github.com/jupyterlab/jupyterlab/pull/20902)** — Fix `reload()` `waitUntil` default in JSDoc.
